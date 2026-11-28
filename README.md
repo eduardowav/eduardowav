@@ -8,7 +8,7 @@ For an event storymaker, I built a [portfolio website](https://bycarlalima.pages
 
 ## Projects
 
-[TrocaTCG](https://trocatcg.com) is a PWA that automatically matches Pokémon TCG collectors for card trades, including three-way trades (A→B→C→A) found through graph cycle detection in Python. *(live, all 7 roadmap phases shipped)*
+[TrocaTCG](https://trocatcg.com) is a PWA that automatically matches Pokémon TCG collectors for direct card trades. Its three-way trade engine (A→B→C→A, graph cycle detection in Python) is built and tested, but stays behind a feature flag until the three-person trade screen is ready. *(live, all 7 roadmap phases shipped)*
 
 ## Stack
 
