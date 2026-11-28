@@ -3,7 +3,7 @@
 ## What I do
 
 Freelance developer since September 2026, building e-commerce and automations for small businesses.
-For a Pokémon card store, I built [TriadTCG](https://triadtcg.com.br) on my own, from scratch to production in about a month, with automated Mercado Pago payments (webhooks) and catalog import.
+For a Pokémon card store, I built [TriadTCG](https://triadtcg.com.br) on my own, from scratch to production in about a month, with automated Mercado Pago payments (webhooks) and catalog import. In its first 7 weeks, the store made R$ 17,320 across 82 orders.
 For an event storymaker, I built a [portfolio website](https://bycarlalima.pages.dev) and an AI scheduling automation (text → Claude → Notion).
 
 ## Projects
@@ -20,3 +20,7 @@ For an event storymaker, I built a [portfolio website](https://bycarlalima.pages
 ## Currently learning
 
 AI engineering: LLMs, RAG, evals, agents and MCP, built in public in [devdocs-ai](https://github.com/eduardowav/devdocs-ai) and [agenda-ai](https://github.com/eduardowav/agenda-ai).
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/eduardowav) · eduardowav@icloud.com
